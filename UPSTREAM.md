@@ -11,7 +11,7 @@
 | 移植日期 | 2026-12-01 |
 | 移植内容 | 65 个文件（6 个 Python + Dockerfile + prompts） |
 | 目标仓库 | `nzymac/xianyu-ai-monitor` |
-| 可见性 | Private（默认私有，需要公开请自行切换） |
+| 可见性 | Public（已公开，2026-12-01 经用户确认） |
 
 ## 许可声明
 
